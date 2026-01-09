@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./style/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- Adicione no <head> do seu HTML -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <title>Emy Burguer- A melhor hamburgueria de Aluminio</title>
+</head>
+<body>
+    <!-- Header -->
+    <header class=" w-full h-105  bg-zinc-500 bg-[url('assets/bg.png')] bg-cover bg-center ">
+        <div class="w-full h-full flex flex-col justify-center items-center">
+            <img 
+            src="assets/hamb-1.png" 
+            alt="Logo Emy Burguer" 
+            class="w-32 h-32 rounded-full shadow-lg hover:scale-105 transition-transform duration-300">
+            <h1 class="text-3xl mt-4 mb-2 font-bold text-white">Emy Burguer</h1>
+            <span class="text-white font-medium">Estrada da Servidão, 3252 , Oncinha - Aluminio-SP</span>
+            <div class="bg-green-600 px-4 py-2 rounded-full shadow-md mt-5 " id="date-span">
+                <span class="text-white font-medium">Seg a Dom: 8h às 22h</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Fim Header -->
+
+    <h2 class="text-2xl md:text-3xl text-center mt-9 mb-6">Conheça nosso cardápio</h2>
+
+    <!-- inicio cardapio  -->
+    <div id="menu"> 
+        <main class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-2 mb-16">
+            <!-- Produto item -->
+            <div class="flex gap-2">
+                <img 
+                src="assets/hamb-1.png"
+                alt="hamburguer 1"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 transition-transform duration-300">
+            
+                <div>
+                    <p class="font-bold">Hamburguer Smasch</p>
+                    <p class="text-sm">Pão levinho de fermentação natural do trigo, Hamburguer 160g, queijo prato e maionese da casa</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold text-lg">
+                            R$ 25,00
+                        </p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn py-2 hover:bg-green-600 transition-colors duration-300"
+                            data-name="hamburguer-smasch"
+                            data-price="25.00">
+                        
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Fim Produto item -->
+             <!-- Produto2 item -->
+            <div class="flex gap-2">
+                <img 
+                src="assets/hamb-2.png"
+                alt="hamburguer 2"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 transition-transform duration-300">
+            
+                <div>
+                    <p class="font-bold">Hamburguer Duplo</p>
+                    <p class="text-sm">Pão levinho de fermentação natural do trigo, Hamburguer 160g, queijo prato e maionese da casa</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold text-lg">
+                            R$ 32,00
+                        </p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn py-2 hover:bg-green-600 transition-colors duration-300"
+                            data-name="hamburguer-duplo"
+                            data-price="32.00">
+                        
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Fim Produto2 item -->
+               <!-- Produto3 item -->
+            <div class="flex gap-2">
+                <img 
+                src="assets/hamb-3.png"
+                alt="hamburguer 3"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 transition-transform duration-300">
+            
+                <div>
+                    <p class="font-bold">Hamburguer X-Salada</p>
+                    <p class="text-sm">Pão levinho de fermentação natural do trigo, Hamburguer 160g, queijo prato e maionese da casa</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold text-lg">
+                            R$ 38,00
+                        </p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn py-2 hover:bg-green-600 transition-colors duration-300"
+                            data-name="hamburguer-xSalada"
+                            data-price="38.00">
+                        
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Fim Produto3 item -->
+            <!-- Produto4 item -->
+            <div class="flex gap-2">
+                <img 
+                src="assets/hamb-4.png"
+                alt="hamburguer 4"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 transition-transform duration-300">
+            
+                <div>
+                    <p class="font-bold">Hamburguer da Casa</p>
+                    <p class="text-sm">Pão levinho de fermentação natural do trigo, Hamburguer 160g, queijo prato e maionese da casa</p>
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold text-lg">
+                            R$ 38,00
+                        </p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn py-2 hover:bg-green-600 transition-colors duration-300"
+                            data-name="hamburguer-da-casa"
+                            data-price="42.00">
+                        
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Fim Produto4 item -->
+        </main>
+        <!-- Refrigerantes -->
+        <div class="mx-auto max-w-7xl px-2 my-2">
+            <h2 class="font-bold text-xl">
+                Bebidas
+            </h2>
+        </div> 
+        <!-- grid refrigerantes -->
+         <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-10 mx-auto max-w-7xl px-2 mb-16">
+            <div class="flex gap-2 w-full">
+                <img 
+                src="assets/refri-1.png"
+                alt="refrigerante 1"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 transition-transform duration-300">
+            
+                <div class="w-full">
+                    <p class="font-bold">Coca-Cola Lata</p>
+                    
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold text-lg">
+                            R$ 12,00
+                        </p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn py-2 hover:bg-green-600 transition-colors duration-300"
+                            data-name="Coca-Cola-lata"
+                            data-price="12.00">
+                        
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flex gap-2 w-full">
+                <img 
+                src="assets/refri-2.png"
+                alt="refrigerante 2"
+                class="w-28 h-28 rounded-md hover:scale-110 hover:-rotate-2 transition-transform duration-300">
+            
+                <div class="w-full">
+                    <p class="font-bold">Guaraná zero</p>
+                    
+                    <div class="flex justify-between items-center mt-2">
+                        <p class="font-bold text-lg">
+                            R$ 9,00
+                        </p>
+                        <button class="bg-gray-900 px-5 rounded add-to-cart-btn py-2 hover:bg-green-600 transition-colors duration-300"
+                            data-name="Guaraná-zero"
+                            data-price="9.00">
+                        
+                            <i class="fa fa-cart-plus text-lg text-white"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+         </div>
+         
+         <!-- fim grid refrigerantes -->
+         <!-- fim Refrigerantes -->
+    </div>
+     <!-- fim cardapio -->
+
+    
+     <!-- modal Cart -->
+      <div class="bg-black/60 w-full h-full fixed top-0 left-0 z-[99] hidden justify-center items-center " id="cart-modal">
+        <div class="bg-white p-5 rounded-md min-w-[90%] md:min-w-[600px]">
+            <h2 class="text-center font-bold text-2xl mb-2">Meu Carrinho</h2>
+            <div id="cart-items" class="flex flex-col justify-between mb-2"></div>
+            <p class="font-bold mt-2">Total: R$ <span id="cart-total">0</span></p>
+            <p class="font-bold mt-4">Endereço de Entrega:</p>
+            <input 
+                type="text"
+                id="address"
+                placeholder="Digite seu endereço completo"
+                class="w-full border p-2 rounded-md mb-2"
+            >
+            <p class="text-red-500 hidden " id="address-warn">Digite seu endereço completo</p>
+            <div class="flex justify-between gap-2 mt-4">
+                <button id="close-modal" class="bg-red-500 px-5 py-2 rounded-md font-bold">Fechar</button>
+                <button id="checkout-btn" class="bg-green-500 px-5 py-2 rounded-md font-bold">Finalizar Pedido</button>
+            </div>
+        </div>
+      </div>
+    <!-- fim modal Cart -->
+
+
+      <!-- footer -->
+       <footer class="w-full bg-red-500 px-4 py-2 fixed bottom-0 left-0 flex justify-center items-center shadow-lg">
+        <button class="flex items-center gap-2 font-bold text-white" id="cart-btn">
+        (<span id="cart-count">0</span>)
+         Ver carrinho
+         <i><i class="fa fa-cart-plus text-lg text-white"></i>
+        
+        </button>
+       </footer>
+       <!-- fim footer  -->
+       
+    <script src="scripts.js"></script>   
+</body>
+
+</html>
